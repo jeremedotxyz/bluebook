@@ -1,0 +1,24 @@
+export type Sighting = {
+  id: string;
+  case_number: string;
+  reported_at: string;
+  occurred_at: string | null;
+  location_text: string | null;
+  city: string | null;
+  state: string | null;
+  country: string;
+  lat: number | null;
+  lng: number | null;
+  shape: string | null;
+  duration: string | null;
+  description: string | null;
+  source: string;
+  source_url: string | null;
+  source_id: string | null;
+  media_urls: string[] | null;
+  credibility_score: number;
+  is_likely_explained: boolean;
+  explanation: string | null;
+  created_at: string;
+  updated_at: string;
+};
